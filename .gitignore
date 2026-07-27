@@ -1,0 +1,16 @@
+.venv/
+data/chroma/
+data/processed/
+__pycache__/
+*.pyc
+
+# Raw data was provided separately as a zip attachment - not re-committed here
+patent_data_small/
+
+# Working notes not part of the submission - README.md is the
+# submission-facing writeup and is fully self-contained without these.
+docs/
+Thinkstruct backend project.pdf
+
+# Claude Code tool-local settings, not project source
+.claude/

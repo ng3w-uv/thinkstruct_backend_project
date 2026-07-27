@@ -1,0 +1,4 @@
+chromadb==1.5.9
+sentence-transformers==5.6.1
+requests==2.34.2
+streamlit==1.60.0
