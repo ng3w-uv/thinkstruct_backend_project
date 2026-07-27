@@ -1,5 +1,7 @@
 # Patent Claim/Description Search Engine
 
+## (~2 mins Screen Recording feature vid) YouTube Unlisted Video Link: [https://youtu.be/2Xr8edvmqOo]
+
 Take-home submission for the ThinkStruct backend project. A semantic
 search engine over vehicle-related USPTO patent applications
 (`patent_data_small/`, 640 patents, Feb 2024-May 2025, all classified
